@@ -14,7 +14,7 @@ I'm a software engineer with a B.Tech in Artificial Intelligence & Machine Learn
 
 ## 🔨 Projects
 ### [E-commerce Sales & Customer Retention Analysis](https://github.com/ffsSuryansh/ecommerce-retention-analysis)
-*Python, PostgreSQL, Power BI | Dec 2026*
+*Python, PostgreSQL, Power BI 
 - Analyzed 99,441 orders from a public Brazilian e-commerce dataset with SQL joins, CTEs and window functions.
 - Found only 3% of customers bought again, and that late delivery (reviews 2.27 vs 4.29) was not the main reason.
 - Built a 3-page Power BI dashboard (R$15.4M revenue) and proposed an offer test for recent one-time buyers.
