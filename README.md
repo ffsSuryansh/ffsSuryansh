@@ -3,7 +3,7 @@
 📍 Bengaluru, India
 
 ## 🚀 About Me
-I'm a software engineer with a B.Tech in Artificial Intelligence & Machine Learning and with 1+ year of hands-on experience building data-driven products. I like taking messy information, making sense of it, and turning it into something people can act on, whether that's a dashboard, a dataset or a clear recommendation. I work comfortably in Python, SQL, Pandas and Power BI, and I'm looking to bring that to commercial analytics.
+I'm a software engineer with a B.Tech in Artificial Intelligence & Machine Learning and with 2 year of hands-on experience building data-driven products. I like taking messy information, making sense of it, and turning it into something people can act on, whether that's a dashboard, a dataset or a clear recommendation. I work comfortably in Python, SQL, Pandas and Power BI, and I'm looking to bring that to commercial analytics.
 
 ## 🛠️ Core Skills
 - **Analytics & Data:** Python, SQL, MySQL, PostgreSQL, Pandas, NumPy, Scikit-learn, Matplotlib, MATLAB
